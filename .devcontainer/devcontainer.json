@@ -5,7 +5,8 @@
     "ghcr.io/devcontainers/features/python:1": {
       "installTools": true,
       "version": "3.10"
-    }
+    },
+    "ghcr.io/flexwie/devcontainer-features/op:1": {}
   },
   "customizations": {
     "vscode": {
